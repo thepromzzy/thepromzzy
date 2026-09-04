@@ -21,11 +21,11 @@ Welcome to my GitHub! I'm a Software Engineer with over **2 years** of specializ
 ---
 
 ## 📌 Projects
-Pump Exchange — A crypto exchange platform where users can buy, sell, and manage their portfolio. Supports trading BTC, SOL, XRP and more, I built it with a focus on speed and security
+- Pump Exchange — A crypto exchange platform where users can buy, sell, and manage their portfolio. Supports trading BTC, SOL, XRP and more, I built it with a focus on speed and security
 link: https://pumpexchange.vercel.app/
-FitCheck — A simple health tool that i built, it lets users calculate and visualize their BMI
+- FitCheck — A simple health tool that i built, it lets users calculate and visualize their BMI
 link: https://fitcheck-pro.vercel.app/
-Exclusive — A full e-commerce storefront with product categories, flash sales, cart, wishlist, and login/signup flows. Covers electronics, fashion, home, and lifestyle products. I built the whole web app
+- Exclusive — A full e-commerce storefront with product categories, flash sales, cart, wishlist, and login/signup flows. Covers electronics, fashion, home, and lifestyle products. I built the whole web app
 link: https://exclusive-business.vercel.app/
 
 ---
