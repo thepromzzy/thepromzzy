@@ -1,6 +1,6 @@
-👋 Hi, I'm Promise!
+   **Hi, I'm Promise!**
 
-🚀 Software Engineer
+🚀 **Software Engineer**
 
 Welcome to my GitHub! I'm a Software Engineer with over **2 years** of specialized experience in **frontend development**. I build high-performance, user-focused web applications using cutting-edge technologies such as **React, Next.js, and TypeScript**. I am passionate about delivering seamless user experiences, writing clean and efficient code, and continuously learning new technologies.
 
@@ -35,3 +35,11 @@ link: https://exclusive-business.vercel.app/
 - X (Twitter): www.x.com/promiseajacob
 - Email: promiseajacob@gmail.com
 - Portfolio: https://promiseajacob.vercel.app/
+
+---
+
+## 📊 Github Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=thepromzzy&theme=dark)
+
+![Profile views](https://komarev.com/ghpvc/?username=thepromzzy&color=blue)
