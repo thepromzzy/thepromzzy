@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm Promise!
 
-<!--
-**thepromzzy/thepromzzy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm a Software Engineer with over **2 years** of specialized experience in **frontend development**. I build high-performance, user-focused web applications using cutting-edge technologies such as **React, Next.js, and TypeScript**. I am passionate about delivering seamless user experiences, writing clean and efficient code, and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technologies & Skills
+
+### Frontend
+- **HTML/CSS:** Tailwind CSS, Shadcn, Chakra UI
+- **JavaScript Frameworks:** React.js, Next.js, TypeScript
+- **State Management:** Redux, Recoil, Context API, react-query
+
+
+### DevOps & Cloud
+- **Cloud hosting platforms:** Vercel, Render, Netlify
+- **Version control:** Git, GitHub
+
+---
+
+## 📌 Projects
+
+
+---
+
+## 📫 Reach me
+- LinkedIn: www.linkedin.com/in/promiseajacob
+- X (Twitter): www.x.com/promiseajacob
+- Email: promiseajacob@gmail.com
